@@ -1,3 +1,5 @@
+<img src="hello_bitcoin.svg" alt="hello_bitcoin" width="120">
+
 # Hello Bitcoin
 This project is for educational purposes and the original code was taken from https://github.com/veto8/blockchain-book
 
